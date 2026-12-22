@@ -1,7 +1,8 @@
 ![定位小狗说明](https://f0ig0wxaxev960eq.public.blob.vercel-storage.com/announcements/1796049782953_______.jpg)
 
 关注微信小程序签到
-<img width="261" height="250" alt="4fa6b442-7c12-4ce6-9e59-231eb2a7c312" src="https://github.com/user-attachments/assets/d029c68f-f2b3-4575-a252-63f3e4953f76" />
+
+<img width="430" height="430" alt="gh_41109b2528cd_430" src="https://github.com/user-attachments/assets/fcc28743-126c-483f-aa48-b373e00cd4b6" />
 
 
 
